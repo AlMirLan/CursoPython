@@ -1,0 +1,3 @@
+Ejecutar primero el archivo "database.py" para generar la base de datos.
+
+Ejecutar el archivo "main.py" para ejecutar el programa.
